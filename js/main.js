@@ -2,8 +2,8 @@
   'use strict';
 
   const CAKE_VIDEO_LOCAL = 'assets/videos/happy-birthday.mp4';
-  const YOUTUBE_EMBED_ID = '5u4xTa3LR2U';
-  const YOUTUBE_WATCH_URL = 'https://www.youtube.com/watch?v=5u4xTa3LR2U';
+  const YOUTUBE_EMBED_ID = '7Z5o_ejpMOk';
+  const YOUTUBE_WATCH_URL = 'https://www.youtube.com/watch?v=7Z5o_ejpMOk';
 
   const MUSIC_PLAYLIST = [
     {
