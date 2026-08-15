@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Elizabeth</title>
+  <meta name="description" content="A birthday celebration for Elizabeth Robbinson">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Envelope opening screen -->
+  <div id="envelope-screen" class="envelope-screen" aria-hidden="false">
+    <div class="envelope-scene">
+      <p class="envelope-hint">Tap to open</p>
+      <button id="envelope-btn" class="envelope" type="button" aria-label="Open birthday card">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter">
+          <p class="letter-preview">For Mum</p>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-seal">&#10084;</div>
+      </button>
+      <p class="envelope-subtitle">A little something special for Elizabeth</p>
+    </div>
+  </div>
+
+  <!-- Main site (hidden until envelope opens) -->
+  <div id="main-site" class="main-site hidden" aria-hidden="true">
+
+    <header class="site-header">
+      <p class="header-date">15 August</p>
+      <h1>Happy 43rd Birthday, Elizabeth</h1>
+      <p class="header-tagline">With all our love on your special day</p>
+    </header>
+
+    <!-- Music control -->
+    <button id="music-toggle" class="music-toggle" type="button" aria-label="Toggle background music" title="Background music">
+      <span class="music-icon music-icon--on" aria-hidden="true">&#9835;</span>
+      <span class="music-icon music-icon--off" aria-hidden="true">&#9836;</span>
+    </button>
+
+  <main>
+
+    <!-- Photo gallery -->
+    <section class="section gallery-section" id="gallery">
+      <h2 class="section-title">Precious Memories</h2>
+      <p class="section-subtitle">Moments we treasure with you</p>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <div class="gallery-frame">
+            <img src="assets/images/photo-1.jpeg" alt="Memory photo 1" onerror="this.parentElement.classList.add('placeholder')">
+            <div class="gallery-placeholder">
+              <span>Add photo 1</span>
+            </div>
+          </div>
+          <figcaption>A beautiful memory</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-frame">
+            <img src="assets/images/photo-2.jpg" alt="Memory photo 2" onerror="this.parentElement.classList.add('placeholder')">
+            <div class="gallery-placeholder">
+              <span>Add photo 2</span>
+            </div>
+          </div>
+          <figcaption>Together always</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-frame">
+            <img src="assets/images/photo-3.jpg" alt="Memory photo 3" onerror="this.parentElement.classList.add('placeholder')">
+            <div class="gallery-placeholder">
+              <span>Add photo 3</span>
+            </div>
+          </div>
+          <figcaption>Smiles and laughter</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-frame">
+            <img src="assets/images/photo-4.jpg" alt="Memory photo 4" onerror="this.parentElement.classList.add('placeholder')">
+            <div class="gallery-placeholder">
+              <span>Add photo 4</span>
+            </div>
+          </div>
+          <figcaption>Family moments</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-frame">
+            <img src="assets/images/photo-5.jpg" alt="Memory photo 5" onerror="this.parentElement.classList.add('placeholder')">
+            <div class="gallery-placeholder">
+              <span>Add photo 5</span>
+            </div>
+          </div>
+          <figcaption>Love and joy</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="gallery-frame">
+            <img src="assets/images/photo-6.jpg" alt="Memory photo 6" onerror="this.parentElement.classList.add('placeholder')">
+            <div class="gallery-placeholder">
+              <span>Add photo 6</span>
+            </div>
+          </div>
+          <figcaption>Our favourite day</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Messages -->
+    <section class="section messages-section" id="messages">
+      <h2 class="section-title">Messages for Mum</h2>
+      <p class="section-subtitle">Words from the people who love you most</p>
+      <div class="messages-grid">
+
+        <article class="message-card message-card--featured">
+          <div class="message-card-inner">
+            <p class="message-from">With love, always</p>
+            <h3 class="message-author">Matthew</h3>
+            <div class="message-body">
+              <p>Dear Muma,</p>
+              <p>Happy 43rd birthday.</p>
+              <p>You make our home feel safe and warm, and you make ordinary days feel special just by being in them.</p>
+              <p>Thank you for every sacrifice, every prayer, every hug, and every meal made with love.</p>
+              <p>Ruby and Mark are so lucky to have you as their mum, and I am so lucky to have you as mine. Amachi is blessed to have a daughter-in-law like you, and Dad is blessed to have you by his side.</p>
+              <p>Today is about celebrating you. I hope this year brings you rest, joy, and moments that remind you how deeply you are loved.</p>
+              <p>Happy birthday Muma</p>
+              <p class="message-signoff">All my love, always &#10084;</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="message-card">
+          <div class="message-card-inner">
+            <p class="message-from">With love</p>
+            <h3 class="message-author">Dad</h3>
+            <div class="message-body">
+              <p>You are the best gift that God has blessed my life with. I am so happy to have a friend in you. May God bless you abundantly in this coming year like never before...</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="message-card message-card--child">
+          <div class="message-card-inner">
+            <p class="message-from">Lots of love</p>
+            <h3 class="message-author">Ruby</h3>
+            <div class="message-body">
+              <p>Dear Muma, Happy 43rd birthday. Thank you for helping us throughout all these years. I love you to the moon and back, and I always will...<br>Even if I got mad at you, I still love you. May God bless you in the years to come. <br>HAPPY BIRTHDAY MUMA!</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="message-card message-card--child message-card--audio">
+          <div class="message-card-inner">
+            <p class="message-from">Lots of love</p>
+            <h3 class="message-author">Mark</h3>
+            <div class="message-body message-body--audio">
+              <p class="audio-note-hint">A voice message just for Mum</p>
+              <div class="audio-note" data-src="assets/audio/Mark.ogg">
+                <button class="audio-note-btn" type="button" aria-label="Play Mark's message">
+                  <span class="audio-note-icon audio-note-icon--play" aria-hidden="true">&#9654;</span>
+                  <span class="audio-note-icon audio-note-icon--pause" aria-hidden="true">&#10074;&#10074;</span>
+                </button>
+                <div class="audio-note-info">
+                  <span class="audio-note-label">Tap to listen</span>
+                  <div class="audio-note-progress" aria-hidden="true">
+                    <div class="audio-note-progress-bar"></div>
+                  </div>
+                  <span class="audio-note-time">0:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="message-card message-card--audio">
+          <div class="message-card-inner">
+            <p class="message-from">With all my love</p>
+            <h3 class="message-author">Amachi</h3>
+            <div class="message-body message-body--audio">
+              <p class="audio-note-hint">A voice message just for Mum</p>
+              <div class="audio-note" data-src="assets/audio/amachi.ogg">
+                <button class="audio-note-btn" type="button" aria-label="Play Amachi's message">
+                  <span class="audio-note-icon audio-note-icon--play" aria-hidden="true">&#9654;</span>
+                  <span class="audio-note-icon audio-note-icon--pause" aria-hidden="true">&#10074;&#10074;</span>
+                </button>
+                <div class="audio-note-info">
+                  <span class="audio-note-label">Tap to listen</span>
+                  <div class="audio-note-progress" aria-hidden="true">
+                    <div class="audio-note-progress-bar"></div>
+                  </div>
+                  <span class="audio-note-time">0:00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="message-card message-card--extra">
+          <div class="message-card-inner">
+            <p class="message-from">Warm wishes</p>
+            <h3 class="message-author">Lawrence Apapa, Sneha Aunty amnd Esther</h3>
+            <div class="message-body">
+              <p>Happy birthday Princy chachy.<br>Thank you for being a blessing to our family and for being a prayerful big sister in our lives.<br>We love you lots</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="message-card message-card--extra">
+          <div class="message-card-inner">
+            <p class="message-from">Warm wishes</p>
+            <h3 class="message-author">Stannley Apapa, Shoba Aunty and family</h3>
+            <div class="message-body">
+              <p>Happiest Birthday, dear Chechi! ❤️🎂<br>Thank you for being a loving older sister to all of us.
+                <br>Your loving heart, kindness, prayers, and genuine care for each one of us in the family means a lot to us. We are truly grateful to have you in our lives, and we thank God for the blessing that you are to our family.
+                <br>Praying that the Lord will continue to guide you, strengthen you, and use your life mightily for His glory. May He fill your heart with His joy and peace and bless you with many more beautiful years ahead.
+                <br>Have a wonderful and blessed birthday, Chechi! We love you dearly! ❤️🙏</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="message-card message-card--extra">
+          <div class="message-card-inner">
+            <p class="message-from">Warm wishes</p>
+            <h3 class="message-author">Diana Mummy, Jerin Uncle and Eva</h3>
+            <div class="message-body">
+              <p>Happy Birthday! 🥳❤️ I can’t believe I’ve known you since 2003 — 23 years of memories! From our days in Chennai, all the wonderful times in the UAE, and now here in Australia, we’ve come a long way! ❤️ So many memories, laughs and moments that I’ll always cherish. And of course, since 2007, you’ve been more than just my sister-in-law — you’re family and a very special part of my life. Wishing you lots of happiness, love and beautiful moments always. Have a fantastic birthday! 🎂🥰❤️<br><br></p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Cake cutting finale -->
+    <section class="section cake-section" id="cake">
+      <h2 class="section-title">One More Thing...</h2>
+      <div class="cake-reveal">
+        <button id="cake-btn" class="cake-btn" type="button">
+          Something is missing....
+        </button>
+        <p id="cake-announcement" class="cake-announcement hidden" aria-live="polite"></p>
+        <div id="cake-video-wrap" class="cake-video-wrap hidden" aria-hidden="true">
+          <div id="youtube-player" class="youtube-player"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+    <footer class="site-footer">
+      <p>Made with love for Elizabeth Robbinson</p>
+      <p class="footer-date">15 August &middot; Turning 43</p>
+    </footer>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
