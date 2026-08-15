@@ -1,7 +1,9 @@
 (function () {
   'use strict';
 
-  const YOUTUBE_VIDEO_ID = 'aF8voKa_3Us';
+  const CAKE_VIDEO_LOCAL = 'assets/videos/happy-birthday.mp4';
+  const YOUTUBE_EMBED_ID = '5u4xTa3LR2U';
+  const YOUTUBE_WATCH_URL = 'https://www.youtube.com/watch?v=5u4xTa3LR2U';
 
   const MUSIC_PLAYLIST = [
     {
@@ -180,8 +182,70 @@
   const cakeBtn = document.getElementById('cake-btn');
   const cakeAnnouncement = document.getElementById('cake-announcement');
   const cakeVideoWrap = document.getElementById('cake-video-wrap');
-  const youtubePlayer = document.getElementById('youtube-player');
+  const cakePlayer = document.getElementById('cake-player');
+  const cakeVideoFallback = document.getElementById('cake-video-fallback');
+  const cakeYoutubeLink = document.getElementById('cake-youtube-link');
   let cakeRevealed = false;
+
+  function showYoutubeFallback() {
+    cakePlayer.innerHTML = '';
+    cakeVideoFallback.classList.remove('hidden');
+    cakeYoutubeLink.href = YOUTUBE_WATCH_URL;
+  }
+
+  function loadYoutubeEmbed() {
+    cakeVideoFallback.classList.add('hidden');
+    cakePlayer.innerHTML = '';
+
+    const iframe = document.createElement('iframe');
+    iframe.src = `https://www.youtube-nocookie.com/embed/${YOUTUBE_EMBED_ID}?rel=0&modestbranding=1`;
+    iframe.title = 'Happy Birthday song';
+    iframe.allow =
+      'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.allowFullscreen = true;
+
+    iframe.addEventListener('error', showYoutubeFallback);
+    cakePlayer.appendChild(iframe);
+
+    // YouTube blocks some embeds silently — show fallback link underneath as backup
+    const backup = document.createElement('p');
+    backup.className = 'cake-video-backup';
+    backup.innerHTML =
+      'Video not playing? <a href="' +
+      YOUTUBE_WATCH_URL +
+      '" target="_blank" rel="noopener noreferrer">Open on YouTube</a>';
+    cakePlayer.after(backup);
+  }
+
+  function loadLocalVideo() {
+    const video = document.createElement('video');
+    video.src = CAKE_VIDEO_LOCAL;
+    video.controls = true;
+    video.playsInline = true;
+    video.setAttribute('preload', 'metadata');
+    video.title = 'Happy Birthday song';
+
+    video.addEventListener('error', loadYoutubeEmbed);
+    cakePlayer.appendChild(video);
+  }
+
+  async function fileExists(url) {
+    try {
+      const response = await fetch(url, { method: 'HEAD' });
+      return response.ok;
+    } catch {
+      return false;
+    }
+  }
+
+  async function revealCakeVideo() {
+    if (await fileExists(CAKE_VIDEO_LOCAL)) {
+      loadLocalVideo();
+    } else {
+      loadYoutubeEmbed();
+    }
+  }
 
   function revealCake() {
     if (cakeRevealed) return;
@@ -204,14 +268,7 @@
     cakeVideoWrap.classList.remove('hidden');
     cakeVideoWrap.setAttribute('aria-hidden', 'false');
 
-    const iframe = document.createElement('iframe');
-    iframe.src = `https://www.youtube-nocookie.com/embed/${YOUTUBE_VIDEO_ID}?rel=0&modestbranding=1`;
-    iframe.title = 'Happy Birthday song';
-    iframe.allow =
-      'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-    iframe.allowFullscreen = true;
-
-    youtubePlayer.appendChild(iframe);
+    revealCakeVideo();
 
     setTimeout(() => {
       cakeVideoWrap.scrollIntoView({ behavior: 'smooth', block: 'center' });

@@ -100,7 +100,12 @@ Once the site is live, create a QR code pointing to your Pages URL:
 
 Print the QR code on a small card or gift tag so Mum can scan it on her phone.
 
-## Cake-Cutting Moment
+## Cake-Cutting Video
+
+The original YouTube link you chose has **embedding disabled** by its owner, so it cannot play inside the website. The site now uses an embeddable Happy Birthday video instead.
+
+**Optional — use your own video file:**  
+Save an MP4 as `assets/videos/happy-birthday.mp4` and it will play on the site instead of YouTube. This is the most reliable option if you want a specific recording.
 
 At the bottom of the site, Mum will see **"Something is missing...."** When she taps it:
 
