@@ -1,6 +1,6 @@
-# Happy Birthday, Elizabeth
+# Happy Birthday
 
-A personal birthday website for Elizabeth Robbinson — elegant, warm, and interactive.
+A personal birthday website — elegant, warm, and interactive.
 
 ## Features
 
