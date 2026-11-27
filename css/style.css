@@ -1,18 +1,22 @@
 /* ===== Variables ===== */
 :root {
-  --blush-light: #fdf2f0;
-  --blush: #f0d4d0;
-  --blush-mid: #e4b8b2;
-  --blush-deep: #c9898a;
-  --cream: #fffaf5;
-  --cream-warm: #f5ebe0;
-  --gold: #c9a86c;
-  --gold-light: #e8d5a8;
-  --text: #4a3728;
-  --text-soft: #7a6558;
-  --white: #ffffff;
-  --shadow: rgba(74, 55, 40, 0.1);
-  --shadow-deep: rgba(74, 55, 40, 0.18);
+  --blush-light: #f0e0d6;
+  --blush: #c9928a;
+  --blush-mid: #9a5558;
+  --blush-deep: #6e2c38;
+  --cream: #f4eadc;
+  --cream-warm: #e4d0bb;
+  --gold: #b0893e;
+  --gold-light: #d4bc7a;
+  --wine: #4a1822;
+  --burgundy: #3a121c;
+  --ivory: #faf3ea;
+  --text: #2a1410;
+  --text-soft: #5a3d36;
+  --text-on-dark: #f4eadc;
+  --white: #faf3ea;
+  --shadow: rgba(42, 20, 16, 0.16);
+  --shadow-deep: rgba(42, 20, 16, 0.32);
   --font-display: 'Cormorant Garamond', Georgia, serif;
   --font-body: 'Source Sans 3', system-ui, sans-serif;
   --radius: 12px;
@@ -32,7 +36,7 @@ html {
 
 body {
   font-family: var(--font-body);
-  font-weight: 300;
+  font-weight: 400;
   color: var(--text);
   background: var(--cream);
   line-height: 1.7;
@@ -56,7 +60,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(160deg, var(--blush-light) 0%, var(--cream) 40%, var(--cream-warm) 100%);
+  background: linear-gradient(160deg, var(--burgundy) 0%, var(--wine) 48%, #5c2430 100%);
   transition: opacity 0.8s ease, visibility 0.8s ease;
 }
 
@@ -75,7 +79,7 @@ img {
   font-family: var(--font-display);
   font-size: 1.1rem;
   font-style: italic;
-  color: var(--text-soft);
+  color: var(--gold-light);
   margin-bottom: 1.5rem;
   animation: gentle-pulse 2.5s ease-in-out infinite;
 }
@@ -84,8 +88,9 @@ img {
   margin-top: 2rem;
   font-family: var(--font-display);
   font-size: 1.25rem;
-  color: var(--text-soft);
+  color: var(--text-on-dark);
   font-style: italic;
+  opacity: 0.88;
 }
 
 .envelope {
@@ -111,7 +116,7 @@ img {
   inset: 0;
   background: var(--blush-mid);
   border-radius: 4px;
-  box-shadow: 0 8px 32px var(--shadow-deep);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
 }
 
 .envelope-front {
@@ -187,7 +192,7 @@ img {
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-style: italic;
-  color: var(--blush-deep);
+  color: var(--wine);
 }
 
 .envelope-seal {
@@ -223,7 +228,7 @@ img {
 .site-header {
   text-align: center;
   padding: 4rem 1.5rem 3rem;
-  background: linear-gradient(180deg, var(--blush-light) 0%, var(--cream) 100%);
+  background: linear-gradient(180deg, var(--burgundy) 0%, var(--wine) 70%, #5a2230 100%);
   position: relative;
   overflow: hidden;
 }
@@ -235,7 +240,7 @@ img {
   left: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(ellipse at center, rgba(201, 168, 108, 0.08) 0%, transparent 60%);
+  background: radial-gradient(ellipse at center, rgba(212, 188, 122, 0.16) 0%, transparent 58%);
   pointer-events: none;
 }
 
@@ -244,7 +249,7 @@ img {
   font-size: 1rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--gold-light);
   margin-bottom: 0.75rem;
 }
 
@@ -252,15 +257,16 @@ img {
   font-family: var(--font-display);
   font-size: clamp(2.2rem, 6vw, 3.5rem);
   font-weight: 600;
-  color: var(--text);
+  color: var(--text-on-dark);
   line-height: 1.2;
   margin-bottom: 0.75rem;
 }
 
 .header-tagline {
   font-size: 1.1rem;
-  color: var(--text-soft);
+  color: var(--gold-light);
   font-style: italic;
+  opacity: 0.92;
 }
 
 /* ===== Music Toggle ===== */
@@ -272,9 +278,9 @@ img {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid var(--blush-mid);
-  background: var(--white);
-  color: var(--blush-deep);
+  border: 1px solid var(--gold);
+  background: var(--wine);
+  color: var(--gold-light);
   font-size: 1.3rem;
   cursor: pointer;
   box-shadow: 0 4px 16px var(--shadow);
@@ -286,7 +292,8 @@ img {
 
 .music-toggle:hover {
   transform: scale(1.08);
-  background: var(--blush-light);
+  background: var(--blush-deep);
+  color: var(--ivory);
 }
 
 .music-toggle:focus-visible {
@@ -332,7 +339,8 @@ img {
 
 /* ===== Gallery ===== */
 .gallery-section {
-  background: var(--white);
+  background: linear-gradient(180deg, #ead8c8 0%, var(--cream) 100%);
+  border-radius: var(--radius);
 }
 
 .gallery-grid {
@@ -351,7 +359,7 @@ img {
   border-radius: var(--radius);
   overflow: hidden;
   background: var(--blush-light);
-  border: 2px solid var(--blush);
+  border: 2px solid var(--blush-mid);
   box-shadow: 0 4px 20px var(--shadow);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -404,7 +412,8 @@ img {
 
 /* ===== Messages ===== */
 .messages-section {
-  background: linear-gradient(180deg, var(--cream) 0%, var(--blush-light) 100%);
+  background: linear-gradient(180deg, var(--cream-warm) 0%, #ecd4c8 55%, #e4c4bc 100%);
+  border-radius: var(--radius);
 }
 
 .messages-grid {
@@ -418,11 +427,11 @@ img {
 }
 
 .message-card-inner {
-  background: var(--white);
+  background: var(--ivory);
   border-radius: var(--radius);
   padding: 2rem;
   box-shadow: 0 4px 20px var(--shadow);
-  border: 1px solid var(--blush);
+  border: 1px solid var(--blush-mid);
   height: 100%;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -433,8 +442,8 @@ img {
 }
 
 .message-card--featured .message-card-inner {
-  border-color: var(--gold-light);
-  background: linear-gradient(145deg, var(--white) 0%, var(--blush-light) 100%);
+  border-color: var(--gold);
+  background: linear-gradient(145deg, var(--ivory) 0%, var(--cream-warm) 100%);
 }
 
 .message-from {
@@ -452,7 +461,7 @@ img {
   color: var(--text);
   margin-bottom: 1rem;
   padding-bottom: 0.75rem;
-  border-bottom: 1px solid var(--blush);
+  border-bottom: 1px solid var(--blush-mid);
 }
 
 .message-age {
@@ -478,8 +487,8 @@ img {
 }
 
 .message-card--child .message-card-inner {
-  border-color: var(--gold-light);
-  background: linear-gradient(145deg, #fffef9 0%, var(--cream-warm) 100%);
+  border-color: var(--gold);
+  background: linear-gradient(145deg, var(--ivory) 0%, #ead8c4 100%);
 }
 
 /* ===== Audio notes ===== */
@@ -502,9 +511,9 @@ img {
   align-items: center;
   gap: 1rem;
   padding: 1rem 1.25rem;
-  background: var(--blush-light);
+  background: var(--cream-warm);
   border-radius: 999px;
-  border: 1px solid var(--blush);
+  border: 1px solid var(--blush-mid);
   transition: box-shadow 0.3s ease, transform 0.2s ease;
 }
 
@@ -513,8 +522,8 @@ img {
 }
 
 .audio-note.is-playing {
-  border-color: var(--gold-light);
-  background: linear-gradient(135deg, var(--blush-light), var(--cream-warm));
+  border-color: var(--gold);
+  background: linear-gradient(135deg, var(--cream-warm), #e8cfc0);
 }
 
 .audio-note.is-missing {
@@ -591,7 +600,7 @@ img {
 
 .audio-note-progress {
   height: 4px;
-  background: var(--blush);
+  background: var(--blush-mid);
   border-radius: 2px;
   overflow: hidden;
 }
@@ -625,7 +634,7 @@ img {
 .cake-section {
   text-align: center;
   padding-bottom: 6rem;
-  background: var(--white);
+  background: var(--cream);
 }
 
 .cake-reveal {
@@ -637,9 +646,9 @@ img {
   font-family: var(--font-display);
   font-size: 1.4rem;
   font-style: italic;
-  color: var(--text-soft);
-  background: var(--blush-light);
-  border: 2px dashed var(--blush-mid);
+  color: var(--wine);
+  background: var(--cream-warm);
+  border: 2px dashed var(--blush-deep);
   border-radius: var(--radius);
   padding: 1.25rem 2.5rem;
   cursor: pointer;
@@ -648,9 +657,9 @@ img {
 }
 
 .cake-btn:hover {
-  background: var(--blush);
-  border-color: var(--blush-deep);
-  color: var(--text);
+  background: var(--blush-deep);
+  border-color: var(--wine);
+  color: var(--ivory);
   transform: scale(1.02);
 }
 
@@ -667,7 +676,7 @@ img {
   font-family: var(--font-display);
   font-size: clamp(1.8rem, 5vw, 2.8rem);
   font-weight: 600;
-  color: var(--blush-deep);
+  color: var(--wine);
   margin-bottom: 2rem;
   animation: celebrate-bounce 0.8s ease;
 }
@@ -676,7 +685,7 @@ img {
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: 0 8px 40px var(--shadow-deep);
-  border: 3px solid var(--gold-light);
+  border: 3px solid var(--gold);
   animation: fade-in 0.8s ease;
 }
 
@@ -745,8 +754,8 @@ img {
 .site-footer {
   text-align: center;
   padding: 2rem 1.5rem 3rem;
-  background: var(--cream-warm);
-  color: var(--text-soft);
+  background: var(--burgundy);
+  color: var(--gold-light);
   font-size: 0.9rem;
 }
 
